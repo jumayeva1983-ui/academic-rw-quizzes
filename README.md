@@ -1,9 +1,9 @@
-# Caravan Challenge
+# Online practice
 
-Online challenges (one page per stop, 45 stops) for the textbook *Reading and Writing Practice* (Silk Road Writers series; D. K. Jumayeva, Navoi, 2026). The QR codes in the book open `https://jumayeva1983-ui.github.io/academic-rw-quizzes/lessonNN.html`.
+Self-check exercises (one page per lesson, 45 lessons) for the textbook *Reading and Writing Practice* (D. K. Jumayeva, Navoi, 2026). The QR codes in the book open `https://jumayeva1983-ui.github.io/academic-rw-quizzes/lessonNN.html`. These addresses must not change.
+
+- `lesson07.html`, `lesson16.html` … `lesson45.html`: exercises for the revised textbook (December 2026).
+- `lesson01.html` … `lesson06.html`, `lesson08.html` … `lesson15.html`: still the exercises of the first version (November 2026).
+- `november-2026/`: all 45 exercises of the first version; `kitob.html` and `modul1.html` … `modul4.html`: the online book of the first version.
 
 The pages are built from the textbook source (`quiz/data/lessonNN.json`, `tools/build_quiz.py`); edit them there and copy `quiz/site/` here again.
-
-## The online book
-
-`kitob.html` is the whole book (45 stops, glossary, references) and `modul1.html` … `modul4.html` are the four modules, each a single self-contained file with the pictures and the Caravan Challenges inside. The textbook (page 8) and the Teacher's Guide (figure 1.1) link to `kitob.html`. They are built from `darslik/flipbook/Silk_Road_Writers_flipbook.html` and `Modul<N>_flipbook.html` of the textbook source (`tools/build_module.py all`); copy them here again after a rebuild.
